@@ -58,9 +58,9 @@ Ele continua pesquisando em ciclos até você pressionar **Ctrl+C**. Também pod
 
 O agente mantém o JSON como banco principal. Para também gerar uma cópia HTML atualizada:
 
-1. Abra `config_agente.json`.
-2. Defina `html_origem` com o caminho do HTML original que contém `const PERSONAGENS = {`.
-3. Defina `html_saida` com o nome da cópia que será gerada.
+1. O `config_agente.json` já vem configurado para o arquivo principal existente no repositório: `o_adivinho (1).html`.
+2. O agente gera a cópia `o_adivinho_atualizado.html` na pasta do projeto.
+3. Se você renomear ou mover o HTML original, ajuste `html_origem` e `html_saida` no arquivo de configuração.
 4. Reinicie o agente.
 
 O arquivo original não é sobrescrito: a saída é uma cópia atualizada. Use essa cópia para testar o jogo.
