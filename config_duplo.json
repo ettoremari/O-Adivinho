@@ -1,0 +1,40 @@
+{
+  "intervalo_entre_ciclos": 45,
+  "agentes": [
+    {
+      "nome": "AGENTE 1 — FAMOSOS E PERSONALIDADES",
+      "max_personagens_por_ciclo": 8,
+      "categorias": [
+        "Atores do Brasil",
+        "Cantores do Brasil",
+        "Apresentadores de televisão do Brasil",
+        "Personalidades da Internet do Brasil",
+        "Influenciadores digitais do Brasil",
+        "Atores dos Estados Unidos",
+        "Cantores dos Estados Unidos",
+        "Políticos do Brasil",
+        "Presidentes do Brasil",
+        "Cientistas do Brasil",
+        "Escritores do Brasil"
+      ]
+    },
+    {
+      "nome": "AGENTE 2 — ESPORTES E FICÇÃO",
+      "max_personagens_por_ciclo": 8,
+      "categorias": [
+        "Futebolistas do Brasil",
+        "Futebolistas de Portugal",
+        "Futebolistas da Argentina",
+        "Jogadores de futebol da Inglaterra",
+        "Personagens de anime e mangá",
+        "Personagens de Dragon Ball",
+        "Personagens de Naruto",
+        "Personagens de One Piece",
+        "Personagens da Marvel Comics",
+        "Personagens da DC Comics",
+        "Personagens de jogos eletrônicos",
+        "Figuras da mitologia grega"
+      ]
+    }
+  ]
+}
