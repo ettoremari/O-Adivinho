@@ -1,0 +1,33 @@
+{
+  "idioma_wikipedia": "pt",
+  "modelo_ollama": "qwen2.5:3b",
+  "pausa_entre_personagens_segundos": 4,
+  "pausa_entre_ciclos_segundos": 60,
+  "max_personagens_por_ciclo": 10,
+  "resultados_busca": 5,
+  "limite_minimo_atributos_conhecidos": 12,
+  "categorias": [
+    "Cientistas do Brasil",
+    "Cientistas dos Estados Unidos",
+    "Futebolistas do Brasil",
+    "Futebolistas de Portugal",
+    "Atores do Brasil",
+    "Atores dos Estados Unidos",
+    "Cantores do Brasil",
+    "Cantores dos Estados Unidos",
+    "Escritores do Brasil",
+    "Escritores dos Estados Unidos",
+    "Políticos do Brasil",
+    "Presidentes do Brasil",
+    "Personagens de anime e mangá",
+    "Personagens da Marvel Comics",
+    "Personagens da DC Comics",
+    "Personagens de Dragon Ball",
+    "Personagens de Naruto",
+    "Personagens de One Piece",
+    "Personagens de jogos eletrônicos",
+    "Figuras da mitologia grega"
+  ],
+  "html_origem": "o_adivinho (1).html",
+  "html_saida": "o_adivinho_atualizado.html"
+}
